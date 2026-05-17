@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>E-Commerce App</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:#f2f2f2;
+text-align:center;
+padding:20px;
+}
+
+.container{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:10px;
+width:200px;
+}
+
+button{
+padding:10px;
+background:blue;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+#cart{
+margin-top:30px;
+font-size:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>E-Commerce Web Application</h1>
+
+<div class="container">
+
+<div class="card">
+<h2>Product 1</h2>
+<p>Price: ₹500</p>
+<button onclick="addToCart()">Add to Cart</button>
+</div>
+
+<div class="card">
+<h2>Product 2</h2>
+<p>Price: ₹700</p>
+<button onclick="addToCart()">Add to Cart</button>
+</div>
+
+<div class="card">
+<h2>Product 3</h2>
+<p>Price: ₹1000</p>
+<button onclick="addToCart()">Add to Cart</button>
+</div>
+
+</div>
+
+<div id="cart">
+Cart Items: <span id="count">0</span>
+</div>
+
+<script>
+
+let count=0;
+
+function addToCart(){
+
+count++;
+
+document.getElementById("count").innerText=count;
+
+}
+
+</script>
+
+</body>
+</html>
